@@ -41,3 +41,6 @@ Developed an interactive HR dashboard that helps monitor workforce trends, explo
 
 **Project Domain:** Human Resources Analytics  
 **Skills:** Data Analysis | SQL | Power BI | DAX | Business Intelligence
+
+<img width="600" height="339" alt="image" src="https://github.com/user-attachments/assets/19ea145d-e0da-42ed-ae3e-2870297752aa" />
+
